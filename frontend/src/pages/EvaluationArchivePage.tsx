@@ -1,0 +1,1 @@
+import {useQuery} from '../api/client';import {Status,Table} from '../components/shared';import {Row} from '../types/api';export default function Page(){const q=useQuery<Row[]>('/reports/');return <><h1>Evaluation archive</h1><Status {...q}/>{q.data&&<Table rows={q.data} columns={['created_at', 'run_id', 'dataset_version_id', 'metrics', 'errors']}/>}</>}

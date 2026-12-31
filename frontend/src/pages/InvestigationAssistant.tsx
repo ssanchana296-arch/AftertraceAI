@@ -1,0 +1,1 @@
+import {ChatWindow} from '../components/chat/ChatWindow';export default function InvestigationAssistant(){return <><div className="eyebrow">INTELLIGENCE / GLOBAL SCOPE</div><h1>General Intelligence Assistant</h1><p>Search across all available records without selecting an investigation.</p><ChatWindow/></>}

@@ -1,0 +1,9 @@
+# AFTERTRACE v2 — Batch 4
+
+Frontend only. Extract `frontend` beside the Batch 3B backend files. Start the existing backend at 127.0.0.1:8012. In frontend run `npm install`, `npm run dev`, then open http://127.0.0.1:5173. `npm run build` performs type checking and Vite bundling. Vite proxies API requests to the backend; no external AI calls or seeded records. Authentication is in memory; reload requires login. Do not deploy the Vite development server publicly.
+
+## Verification
+TypeScript checked using dependencies from the uploaded original frontend. Vite build attempted but blocked by missing Linux Rollup native dependency in the uploaded Windows node_modules. Install dependencies normally on the target machine. No browser or populated end-to-end verification performed.
+
+## API boundaries
+Batch 3B only lists active dataset version IDs; restore requires a known deleted version ID. Preview returns raw rows and suggested mapping, not validation results. Backend validates on commit. Evidence custody transitions are submitted to backend, but no custody history read endpoint exists. Evidence registration and binary upload are separate requests; a failed attachment can leave an evidence metadata record. DNA inline upload creates DNA/evidence/custody; attach the binary to the evidence row afterwards. Private chat accepts investigation UUIDs only, not person/remains UUIDs. No relationship listing API exists to show investigation-linked candidates. Lists may be capped by backend; dashboard investigation count is returned rows only. No claim of full security or production readiness. Backend 3B unchanged. Original archive has a dark navy sidebar and light main area; this implementation uses requested dark/slate throughout, retaining navy/teal palette rather than claiming pixel parity.

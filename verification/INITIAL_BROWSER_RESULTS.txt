@@ -1,0 +1,78 @@
+SCREENSHOT 01-login
+SCREENSHOT 02-empty-dashboard
+PASS empty dashboard and graph controls
+SCREENSHOT 03-import-preview
+SCREENSHOT 04-import-saved
+PASS dataset preview and save, both case pools
+SCREENSHOT 05-correlation
+SCREENSHOT 06-agreement
+SCREENSHOT 07-link-analysis
+SCREENSHOT 08-selected-inspector
+PASS populated graph, correlation, agreements, selection, drag, zoom, fit, reset
+SCREENSHOT 09-private-assistant
+SCREENSHOT 10-private-candidates
+SCREENSHOT 11-general-table
+PASS both assistants, structured candidate and registry results
+SCREENSHOT 12-person-registry
+SCREENSHOT 13-dossier
+PASS case board direct assistant
+SCREENSHOT 14-investigations
+SCREENSHOT 15-relationships
+SCREENSHOT 16-dna
+SCREENSHOT 17-quality
+SCREENSHOT 18-evidence
+SCREENSHOT 19-sightings
+SCREENSHOT 20-tip-review
+SCREENSHOT 21-reports
+SCREENSHOT 22-audit
+SCREENSHOT 23-settings
+SCREENSHOT 24-evaluation
+SCREENSHOT 25-search
+SCREENSHOT 26-users
+SCREENSHOT 27-synthetic-disabled
+SCREENSHOT 28-missing-upload
+SCREENSHOT 29-remains-upload
+SCREENSHOT 30-dna-upload
+SCREENSHOT 31-public-tip
+SCREENSHOT 32-laptop-dashboard
+SCREENSHOT 33-mobile-dashboard
+SCREENSHOT 34-mobile-navigation
+SCREENSHOT 35-mobile-case-assistant
+PASS all major routes rendered; no uncaught page errors or external requests
+backend.log 0 - "GET /api/v1/initialization/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42520 - "GET /api/v1/ingestion/versions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42528 - "GET /api/v1/ingestion/versions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42514 - "GET /api/v1/initialization/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42522 - "GET /api/v1/initialization/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42548 - "GET /api/v1/ingestion/versions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42540 - "GET /api/v1/initialization/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42574 - "GET /api/v1/ingestion/versions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42564 - "GET /api/v1/initialization/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42604 - "GET /api/v1/dashboard/totals HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42640 - "GET /api/v1/dashboard/totals HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42588 - "GET /api/v1/dashboard/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42618 - "GET /api/v1/correlations/?page=1&page_size=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42614 - "GET /api/v1/admin/audit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42626 - "GET /api/v1/dashboard/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42644 - "GET /api/v1/admin/audit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42648 - "GET /api/v1/correlations/?page=1&page_size=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42650 - "GET /api/v1/correlations/8680b79b-0a5f-433f-b155-765f3d5a91ef/agreements HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42674 - "GET /api/v1/correlations/8680b79b-0a5f-433f-b155-765f3d5a91ef/agreements HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42688 - "GET /api/v1/correlations/8680b79b-0a5f-433f-b155-765f3d5a91ef/agreements HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42664 - "GET /api/v1/search/?q=a2f396e9-bd40-4b1f-81e8-e9553224547d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42670 - "GET /api/v1/search/?q=9e321f62-e414-474a-a33f-af11bd1a81a7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42718 - "GET /api/v1/correlations/8680b79b-0a5f-433f-b155-765f3d5a91ef/agreements HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42714 - "GET /api/v1/search/?q=9e321f62-e414-474a-a33f-af11bd1a81a7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42698 - "GET /api/v1/search/?q=a2f396e9-bd40-4b1f-81e8-e9553224547d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47524 - "GET /api/v1/chat/scopes?search=&page=1&size=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47534 - "GET /api/v1/chat/scopes?search=&page=1&size=100 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [99]
+
+frontend.log 
+  VITE v6.4.6  ready in 1287 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+

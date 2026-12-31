@@ -1,0 +1,1 @@
+import {Link} from 'react-router-dom';export default function Page(){return <><h1>Synthetic records disabled</h1><p>AFTERTRACE accepts only uploaded datasets and authorized manual entries.</p><Link to="/initialize">Open dataset upload</Link></>}

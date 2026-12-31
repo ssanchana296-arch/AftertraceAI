@@ -1,0 +1,11 @@
+{
+  "records_per_pool": 65,
+  "current_pairs": 4225,
+  "first_seconds": 31.235401161000027,
+  "rerun_seconds": 32.97501559300008,
+  "pair_sha256": "3dae1db504bd33a76deb65e101def93a93f310bb5cb93333baf42dd0d2d47621",
+  "rank_sha256": "918429266cd8c1ef392e9baa7022e8cd13b408358e384dfc5ed4d5a96fd157b2",
+  "agreements_sha256": "a1d0c82c3212f241cc5fff7114c806f9b247c2c388349e6ba4f7201980dd2420",
+  "dna_sha256": "1bb851d6ebd27d10ee6e77b5037dbec95ff28206176322f15c1972a588dc2c0d",
+  "decisions_sha256": "8493c568d3a3c4f12568d899d0aa857fef79bf25c4bd03aff6b6f18fb80b7126"
+}

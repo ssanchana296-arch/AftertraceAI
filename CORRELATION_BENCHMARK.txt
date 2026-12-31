@@ -1,0 +1,3 @@
+app.services.correlation.original: 900 pairs, 5.394 seconds
+app.services.correlation.engine: 900 pairs, 1.493 seconds
+All candidate scores, states and input hashes identical.

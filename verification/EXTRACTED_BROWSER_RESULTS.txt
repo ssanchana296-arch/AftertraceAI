@@ -1,0 +1,80 @@
+SCREENSHOT 01-login
+SCREENSHOT 02-empty-dashboard
+PASS empty dashboard and graph controls
+SCREENSHOT 03-import-preview
+SCREENSHOT 04-import-saved
+PASS dataset preview and save, both case pools
+SCREENSHOT 05-correlation
+SCREENSHOT 06-agreement
+SCREENSHOT 07-link-analysis
+SCREENSHOT 08-selected-inspector
+PASS populated graph, correlation, agreements, selection, drag, zoom, fit, reset
+SCREENSHOT 09-private-assistant
+SCREENSHOT 10-private-candidates
+SCREENSHOT 11-general-table
+PASS both assistants, structured candidate and registry results
+SCREENSHOT 12-person-registry
+SCREENSHOT 13-dossier
+PASS case board direct assistant
+SCREENSHOT 14-investigations
+SCREENSHOT 15-relationships
+SCREENSHOT 16-dna
+SCREENSHOT 17-quality
+SCREENSHOT 18-evidence
+SCREENSHOT 19-sightings
+SCREENSHOT 20-tip-review
+SCREENSHOT 21-reports
+SCREENSHOT 22-audit
+SCREENSHOT 23-settings
+SCREENSHOT 24-evaluation
+SCREENSHOT 25-search
+SCREENSHOT 26-users
+SCREENSHOT 27-synthetic-disabled
+SCREENSHOT 28-missing-upload
+SCREENSHOT 29-remains-upload
+SCREENSHOT 30-dna-upload
+SCREENSHOT 31-public-tip
+SCREENSHOT 32-laptop-dashboard
+SCREENSHOT 33-mobile-dashboard
+SCREENSHOT 34-mobile-navigation
+SCREENSHOT 35-mobile-case-assistant
+PASS all major routes rendered; no uncaught page errors or external requests
+backend.log  "GET /api/v1/ingestion/versions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41150 - "GET /api/v1/ingestion/versions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41164 - "GET /api/v1/ingestion/versions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41170 - "GET /api/v1/ingestion/versions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41168 - "GET /api/v1/initialization/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41162 - "GET /api/v1/initialization/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41136 - "GET /api/v1/initialization/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41182 - "GET /api/v1/initialization/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41188 - "GET /api/v1/ingestion/versions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41220 - "GET /api/v1/admin/audit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41204 - "GET /api/v1/dashboard/totals HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41200 - "GET /api/v1/dashboard/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41234 - "GET /api/v1/dashboard/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41226 - "GET /api/v1/correlations/?page=1&page_size=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41240 - "GET /api/v1/dashboard/totals HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41268 - "GET /api/v1/correlations/?page=1&page_size=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41254 - "GET /api/v1/admin/audit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41270 - "GET /api/v1/correlations/51866f01-236d-4e73-aa70-3392d71a38ee/agreements HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41316 - "GET /api/v1/correlations/51866f01-236d-4e73-aa70-3392d71a38ee/agreements HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41276 - "GET /api/v1/search/?q=ed6baaa4-e293-4df6-9018-02bbce633612 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41308 - "GET /api/v1/correlations/51866f01-236d-4e73-aa70-3392d71a38ee/agreements HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41292 - "GET /api/v1/search/?q=81d250ef-66c0-4a84-9711-ab3a82cee230 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41328 - "GET /api/v1/search/?q=ed6baaa4-e293-4df6-9018-02bbce633612 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41352 - "GET /api/v1/correlations/51866f01-236d-4e73-aa70-3392d71a38ee/agreements HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41336 - "GET /api/v1/search/?q=81d250ef-66c0-4a84-9711-ab3a82cee230 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41364 - "GET /api/v1/chat/scopes?search=&page=1&size=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41358 - "GET /api/v1/chat/scopes?search=&page=1&size=100 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [55]
+
+frontend.log 
+  VITE v6.4.6  ready in 2161 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+11:38:45 AM [vite] (client) ✨ new dependencies optimized: react/jsx-dev-runtime
+11:38:45 AM [vite] (client) ✨ optimized dependencies changed. reloading
+

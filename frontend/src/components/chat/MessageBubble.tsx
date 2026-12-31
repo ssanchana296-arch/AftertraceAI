@@ -1,0 +1,1 @@
+import {Message} from '../../types/chat';export function MessageBubble({message}:{message:Message}){return <article className={`bubble ${message.role}`}><small>{message.role==='user'?'You':'Offline assistant'}</small><p>{message.text}</p></article>}

@@ -1,0 +1,1 @@
+import {Registry} from '../components/Registry';export default function Page(){return <><h1>Investigations</h1><Registry kind="investigation"/></>}

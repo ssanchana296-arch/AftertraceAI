@@ -1,0 +1,1 @@
+import {useQuery} from '../api/client';import {Status,Dossier} from '../components/shared';export default function Page(){const q=useQuery<Record<string,unknown>>('/admin/settings');return <><h1>Settings</h1><p>Read-only runtime configuration. Change server settings in .env and restart.</p><Status {...q}/>{q.data&&<Dossier row={q.data}/>}</>}

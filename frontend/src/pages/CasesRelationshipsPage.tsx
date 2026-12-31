@@ -1,0 +1,1 @@
+import {Registry} from '../components/Registry';export default function Page(){return <><h1>Cases & relationships</h1><Registry kind="missing_persons"/><Registry kind="unidentified_remains"/></>}

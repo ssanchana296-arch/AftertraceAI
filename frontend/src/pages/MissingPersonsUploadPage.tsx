@@ -1,0 +1,1 @@
+import {DatasetUploadWorkspace} from '../components/DatasetUploadWorkspace';export default function Page(){return <><h1>Dataset upload</h1><DatasetUploadWorkspace kind="missing_persons"/></>}

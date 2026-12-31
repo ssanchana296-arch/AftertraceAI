@@ -1,0 +1,1 @@
+import {useQuery} from '../api/client';import {Status,Table} from '../components/shared';import {Row} from '../types/api';export default function Page(){const q=useQuery<Row[]>('/quality/');return <><h1>Data quality</h1><Status {...q}/>{q.data&&<Table rows={q.data} />}</>}
